@@ -88,13 +88,16 @@ ________________________________________
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/e85c2ad0-97a6-42da-8544-9c53385fc702" />
 
 •	MOTD banner display<br>
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/15db2a66-9c4b-4744-ba43-de3ac4c457ed" />
+<img width="1031" height="381" alt="image" src="https://github.com/user-attachments/assets/a85ee9ad-5cbe-45b5-8b48-b0ed0e172e82" />
+
 
 •	Password prompts<br>
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/fb5cfbc4-5a1d-4a81-bb01-c30e8d2faef7" />
+<img width="1126" height="687" alt="image" src="https://github.com/user-attachments/assets/0f5a0d6c-88d5-4d3b-9ae2-a0489cd5287c" />
+
 
 •	Saved configuration in NVRAM and flash<br>
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/fcf03e25-4be1-4427-be26-1e7130605df4" />
+<img width="1068" height="656" alt="image" src="https://github.com/user-attachments/assets/a862511f-00bc-4b24-a860-2af13667ab04" />
+
 
 ________________________________________
 # Result
