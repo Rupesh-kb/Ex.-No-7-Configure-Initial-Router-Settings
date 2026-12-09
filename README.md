@@ -16,7 +16,8 @@ ________________________________________<br>
 •	Console cable (RS-232 to Console)<br>
 ________________________________________<br>
 # Network Topology Diagram
-<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/c20311ba-cb35-41a9-984d-fb415c8528c1" />
+<img width="642" height="332" alt="image" src="https://github.com/user-attachments/assets/31521fee-7163-44ef-bb7c-a0e90dea9b7a" />
+
 
 ________________________________________
 # Procedure
@@ -87,7 +88,8 @@ ________________________________________
 •	Saved configuration in NVRAM and flash<br>
 <img width="700" height="717" alt="image" src="https://github.com/user-attachments/assets/e4c41328-f670-4750-b6ba-3c2cf397c590" />
 <img width="698" height="711" alt="image" src="https://github.com/user-attachments/assets/fd909604-9382-4f7a-a76f-078076877074" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d30c27aa-a3ce-46b1-9239-cce940268703" />
+<img width="618" height="467" alt="image" src="https://github.com/user-attachments/assets/ca8c814a-211f-4580-950d-b58ab072773d" />
+
 
 ________________________________________
 # Result
