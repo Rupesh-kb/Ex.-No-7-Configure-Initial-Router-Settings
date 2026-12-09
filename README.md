@@ -1,5 +1,5 @@
-## Ex. No: 7 – Configure Initial Router Settings
-# Date: 8/12/26
+# Ex. No: 7 – Configure Initial Router Settings
+
 ________________________________________
 # Objective
 To perform basic router configuration tasks in Cisco Packet Tracer including:<br>
