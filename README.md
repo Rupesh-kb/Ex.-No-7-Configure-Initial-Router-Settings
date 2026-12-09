@@ -81,15 +81,20 @@ ________________________________________
 •	To save configuration: copy running-config startup-config, wr, copy startup-config flash<br>
 ________________________________________
 # Output (Attach Screenshots)
-•	Console connection to router<br>
-•	Running configuration before and after<br>
-•	MOTD banner display<br>
-•	Password prompts<br>
-•	Saved configuration in NVRAM and flash<br>
-<img width="700" height="717" alt="image" src="https://github.com/user-attachments/assets/e4c41328-f670-4750-b6ba-3c2cf397c590" />
-<img width="698" height="711" alt="image" src="https://github.com/user-attachments/assets/fd909604-9382-4f7a-a76f-078076877074" />
-<img width="618" height="467" alt="image" src="https://github.com/user-attachments/assets/ca8c814a-211f-4580-950d-b58ab072773d" />
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/64580ab5-89f2-4cdc-ad5d-24aedf30f654" />
+
+•	Running configuration before and after<br>
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/e85c2ad0-97a6-42da-8544-9c53385fc702" />
+
+•	MOTD banner display<br>
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/15db2a66-9c4b-4744-ba43-de3ac4c457ed" />
+
+•	Password prompts<br>
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/fb5cfbc4-5a1d-4a81-bb01-c30e8d2faef7" />
+
+•	Saved configuration in NVRAM and flash<br>
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/fcf03e25-4be1-4427-be26-1e7130605df4" />
 
 ________________________________________
 # Result
